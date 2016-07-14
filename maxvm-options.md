@@ -1,3 +1,4 @@
+```
 Usage: maxvm [-options] [class | -jar jarfile]  [args...]
 where options include:
     -X            Print help on non-standard options
@@ -34,3 +35,4 @@ where options include:
     -version      print product version and exit
     -vmextension:<jarpath>[=<options>]
                   load a VM extension
+```
