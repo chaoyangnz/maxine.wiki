@@ -11,6 +11,8 @@ This function is located at `com.oracle.max.vm.native/substrate/maxvm.c`
 
 ### com.oracle.max.vm.native/substrate/maxvm.c
 
+entry point is function `int maxine(int argc, char *argv[], char *executablePath)`
+
 - load image maxin.vm
 
 ```
