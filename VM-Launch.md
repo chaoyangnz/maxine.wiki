@@ -55,4 +55,4 @@ ImageHeader @ 0x1088eb3c0 {
 }
 ```
 - initialize TLA and create TLB
-- invoke `Maxine.run(..)`
+- invoke `Maxine.run(..)` which is annotated with `@VM_ENTRY_POINT`
