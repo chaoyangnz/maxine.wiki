@@ -3,6 +3,8 @@
 
 ### com.oracle.max.vm.native/launch/maxvm.c
 
+since maxvm is an executable, `maxvm.c` has a C `main(int argc, char *argv[])` function.
+
 load the dynamic library `libjvm.dylib`, then find function "maxine" in this lib and finally execute it.
 
 This function is located at `com.oracle.max.vm.native/substrate/maxvm.c`
