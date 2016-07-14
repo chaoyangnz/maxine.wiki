@@ -6,7 +6,7 @@ This function is located at `com.oracle.max.vm.native/substrate/maxvm.c`
 
 ### com.oracle.max.vm.native/substrate/maxvm.c
 
-- load image
+- load image maxin.vm
 
 ```
 ImageHeader @ 0x1088eb3c0 {
