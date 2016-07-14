@@ -54,3 +54,5 @@ ImageHeader @ 0x1088eb3c0 {
                STACK_REFERENCE_MAP_SIZE: 22 (0x0016)
 }
 ```
+- initialize TLA and create TLB
+- invoke `Maxine.run(..)`
