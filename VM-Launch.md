@@ -1,5 +1,5 @@
-com.oracle.max.vm.native/launch/maxvm.c  compile to `maxvm` which implements a simple launcher
-com.oracle.max.vm.native/substrate (include
+- com.oracle.max.vm.native/launch/maxvm.c compile to `maxvm` which implements a simple launcher
+- com.oracle.max.vm.native/substrate (include share/platform) compile to `libjvm.dylib`
 
 ### com.oracle.max.vm.native/launch/maxvm.c
 
